@@ -1,0 +1,35 @@
+# Proyectos de Gradle y Android Studio
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Archivos de configuración de IntelliJ/Android Studio
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+*.iml
+*.iws
+*.ipr
+
+# Archivos específicos del SO (Mac/Windows)
+.DS_Store
+Thumbs.db
+
+# Logs y reportes
+*.log
+primitive-data.txt
+
+# Bundle de salida (APK/AAB)
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Cache de Kotlin
+.kotlin/
